@@ -8,7 +8,7 @@
 <br>
 
 <p align="center">
-  <img src="https://komarev.com/ghpvc/?username=<your-username>&label=Profile%20views&color=0047AB&style=plastic?" alt="<your-username>" height="25" width="160"/>
+  <img src="https://komarev.com/ghpvc/?username=mahmoud81872&label=Profile%20views&color=0047AB&style=plastic?" alt="mahmoud81872" height="25" width="160"/>
 </p>
 
 ## 👋 About me
@@ -55,7 +55,7 @@
   <a href="mailto:<your-email>">
     <img src="https://img.shields.io/badge/gmail-%23EA4335.svg?style=plastic&logo=gmail&logoColor=white" alt="Gmail"/>
   </a>
-  <a href="https://github.com/<your-username>">
+  <a href="https://github.com/mahmoud81872">
     <img src="https://img.shields.io/badge/github-%23181717.svg?style=plastic&logo=github&logoColor=white" alt="GitHub"/>
   </a>
   <a href="<your-whatsapp-link>">
@@ -208,7 +208,7 @@
 
 ----
 
-<p align="center"><img src="https://github-readme-streak-stats.herokuapp.com/?user=<your-username>&theme=tokyonight_duo" alt="<your-username>" /></p>
+<p align="center"><img src="https://github-readme-streak-stats.herokuapp.com/?user=mahmoud81872&theme=tokyonight_duo" alt="mahmoud81872" /></p>
 
 </details>
 
@@ -218,9 +218,9 @@
 
 <p align="center">
   <a href="https://github.com/anuraghazra/github-readme-stats">
-    <img alt="<your-username>'s Github Stats" src="https://github-readme-stats.vercel.app/api?username=<your-username>&show_icons=true&count_private=true&locale=en&theme=tokyonight&layout=compact" height="230"/>
+    <img alt="mahmoud81872's Github Stats" src="https://github-readme-stats.vercel.app/api?username=mahmoud81872&show_icons=true&count_private=true&locale=en&theme=tokyonight&layout=compact" height="230"/>
   </a>
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=<your-username>&langs_count=10&show_icons=true&locale=en&theme=tokyonight" alt="<your-username>" height="230"/>
+  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=mahmoud81872&langs_count=10&show_icons=true&locale=en&theme=tokyonight" alt="mahmoud81872" height="230"/>
   <br/>
 
   <b>Note:</b> Top languages is only a metric of the languages my public code consists of and does not reflect experience or skill level.
@@ -231,7 +231,7 @@
 
 ----
 
-[![](https://github-readme-activity-graph.vercel.app/graph?username=<your-username>&theme=tokyonight)](https://github.com/<your-username>)
+[![](https://github-readme-activity-graph.vercel.app/graph?username=mahmoud81872&theme=tokyonight)](https://github.com/mahmoud81872)
 
 </details>
 
@@ -241,7 +241,7 @@
 
 <p align="center">
   <a href="https://github.com/ryo-ma/github-profile-trophy">
-    <img src="https://github-profile-trophy.vercel.app/?username=<your-username>&layout=compact&theme=tokyonight&column=4&margin-w=15&margin-h=15" alt="<your-username>"/>
+    <img src="https://github-profile-trophy.vercel.app/?username=mahmoud81872&layout=compact&theme=tokyonight&column=4&margin-w=15&margin-h=15" alt="mahmoud81872"/>
   </a>
 </p>
 
@@ -254,13 +254,13 @@
 <div>
   <p align="center">
     <a href="<your-repo-link-1>">
-      <img src="https://github-readme-stats.vercel.app/api/pin/?username=<your-username>&repo=<your-repo-name-1>&theme=tokyonight" alt="GitHub Stats"/>
+      <img src="https://github-readme-stats.vercel.app/api/pin/?username=mahmoud81872&repo=<your-repo-name-1>&theme=tokyonight" alt="GitHub Stats"/>
     </a>
     <a href="<your-repo-link-2>">
-      <img src="https://github-readme-stats.vercel.app/api/pin/?username=<your-username>&repo=<your-repo-name-2>&theme=tokyonight" alt="GitHub Stats"/>
+      <img src="https://github-readme-stats.vercel.app/api/pin/?username=mahmoud81872&repo=<your-repo-name-2>&theme=tokyonight" alt="GitHub Stats"/>
     </a>
     <a href="<your-repo-link-3>">
-      <img src="https://github-readme-stats.vercel.app/api/pin/?username=<your-username>&repo=<your-repo-name-3>&theme=tokyonight" alt="GitHub Stats"/>
+      <img src="https://github-readme-stats.vercel.app/api/pin/?username=mahmoud81872&repo=<your-repo-name-3>&theme=tokyonight" alt="GitHub Stats"/>
     </a>
   </p>
 </div>
@@ -271,5 +271,5 @@
 ## 🐍 A Snake Eating my Contributions Graph
 
 <p align="center">
-  <img src="https://raw.githubusercontent.com/<your-username>/<your-username>/output/snake.svg" alt="Snake Game"/>
+  <img src="https://raw.githubusercontent.com/mahmoud81872/mahmoud81872/output/snake.svg" alt="Snake Game"/>
 </p>
