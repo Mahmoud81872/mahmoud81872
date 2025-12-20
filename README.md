@@ -271,5 +271,5 @@
 ## 🐍 A Snake Eating my Contributions Graph
 
 <p align="center">
-  <img src="https://raw.githubusercontent.com/mahmoud81872/mahmoud81872/output/snake.svg" alt="Snake Game"/>
+  <img src="https://github.com/Mahmoud81872/mahmoud81872/blob/main/snake.svg" alt="Snake Game"/>
 </p>
